@@ -1,0 +1,11 @@
+package com.example.itew4_lab_act3.ui.theme
+
+import androidx.compose.ui.text.font.FontWeight
+import java.time.format.TextStyle
+
+val AppTypography = Typography(
+    headlineMedium = TextStyle(fontWeight = FontWeight.Bold, fontSize = 28.sp, lineHeight = 36.sp),
+    titleMedium = TextStyle(fontWeight = FontWeight.SemiBold, fontSize = 16.sp,  lineHeight = 24.sp),
+    bodyMedium = TextStyle(fontSize = 14.sp, lineHeight = 20.sp),
+    labelLarge = TextStyle(fontWeight = FontWeight.Medium, fontSize = 14.sp,  lineHeight = 20.sp)
+)
