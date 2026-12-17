@@ -25,6 +25,7 @@ import com.example.itew4_lab_act3.ui.components.KitCard
 import com.example.itew4_lab_act3.ui.components.KitTextField
 import com.example.itew4_lab_act3.ui.components.Status
 import com.example.itew4_lab_act3.ui.components.StatusChip
+import com.example.itew4_lab_act3.ui.components.KitSearchBar
 
 @Composable
 fun ComponentShowcaseScreen(
@@ -36,6 +37,7 @@ fun ComponentShowcaseScreen(
     var expanded by rememberSaveable { mutableStateOf(false) }
     var status by rememberSaveable { mutableStateOf(Status.Pending) }
     val dynamicSupported = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+    var query by rememberSaveable { mutableStateOf("") }
 
     Scaffold(modifier = modifier) { padding ->
         Column(
@@ -55,6 +57,12 @@ fun ComponentShowcaseScreen(
                     enabled = dynamicSupported
                 )
             }
+
+            KitSearchBar(
+                value = query,
+                onValueChange = { query = it },
+                placeholder = "Search components"
+            )
 
             KitTextField(
                 value = name,
