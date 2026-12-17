@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.itew4_lab_act3"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.example.itew4_lab_act3"
