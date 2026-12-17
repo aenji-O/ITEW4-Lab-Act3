@@ -1,6 +1,5 @@
 package com.example.itew4_lab_act3.ui.theme
 
-
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -11,10 +10,11 @@ fun AppTheme(
     content: @Composable () -> Unit
 ) {
     val colorScheme = if (darkTheme) DarkColors else LightColors
+
     MaterialTheme(
-            colorScheme = colorScheme,
-    typography = AppTypography,
-    shapes = AppShapes,
-    content = content
+        colorScheme = colorScheme,
+        typography = AppTypography,
+        shapes = AppShapes,
+        content = content
     )
 }

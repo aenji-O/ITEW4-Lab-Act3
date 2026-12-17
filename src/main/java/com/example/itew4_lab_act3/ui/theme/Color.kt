@@ -1,5 +1,7 @@
 package com.example.itew4_lab_act3.ui.theme
 import androidx.compose.ui.graphics.Color
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 
 val primaryLight = Color(0xFF415F91)
 val onPrimaryLight = Color(0xFFFFFFFF)
@@ -217,9 +219,35 @@ val surfaceContainerDarkHighContrast = Color(0xFF2E3036)
 val surfaceContainerHighDarkHighContrast = Color(0xFF393B41)
 val surfaceContainerHighestDarkHighContrast = Color(0xFF45474C)
 
+val LightColors = lightColorScheme(
+    primary = primaryLight, onPrimary = onPrimaryLight,
+    primaryContainer = primaryContainerLight, onPrimaryContainer = onPrimaryContainerLight,
+    secondary = secondaryLight, onSecondary = onSecondaryLight,
+    secondaryContainer = secondaryContainerLight, onSecondaryContainer = onSecondaryContainerLight,
+    tertiary = tertiaryLight, onTertiary = onTertiaryLight,
+    tertiaryContainer = tertiaryContainerLight, onTertiaryContainer = onTertiaryContainerLight,
+    error = errorLight, onError = onErrorLight,
+    errorContainer = errorContainerLight, onErrorContainer = onErrorContainerLight,
+    background = backgroundLight, onBackground = onBackgroundLight,
+    surface = surfaceLight, onSurface = onSurfaceLight,
+    surfaceVariant = surfaceVariantLight, onSurfaceVariant = onSurfaceVariantLight,
+    outline = outlineLight, outlineVariant = outlineVariantLight
+)
 
-
-
+val DarkColors = darkColorScheme(
+    primary = primaryDark, onPrimary = onPrimaryDark,
+    primaryContainer = primaryContainerDark, onPrimaryContainer = onPrimaryContainerDark,
+    secondary = secondaryDark, onSecondary = onSecondaryDark,
+    secondaryContainer = secondaryContainerDark, onSecondaryContainer = onSecondaryContainerDark,
+    tertiary = tertiaryDark, onTertiary = onTertiaryDark,
+    tertiaryContainer = tertiaryContainerDark, onTertiaryContainer = onTertiaryContainerDark,
+    error = errorDark, onError = onErrorDark,
+    errorContainer = errorContainerDark, onErrorContainer = onErrorContainerDark,
+    background = backgroundDark, onBackground = onBackgroundDark,
+    surface = surfaceDark, onSurface = onSurfaceDark,
+    surfaceVariant = surfaceVariantDark, onSurfaceVariant = onSurfaceVariantDark,
+    outline = outlineDark, outlineVariant = outlineVariantDark
+)
 
 
 

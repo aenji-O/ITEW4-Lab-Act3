@@ -1,4 +1,4 @@
-package com.example.itew4_lab_act3.ui.theme
+package com.example.itew4_lab_act3
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -13,12 +13,9 @@ import com.example.itew4_lab_act3.ui.theme.AppTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
         setContent {
             AppTheme {
-                Surface(
-                    modifier = Modifier.fillMaxSize()
-                ) {
+                Surface(modifier = Modifier.fillMaxSize()) {
                     Text(
                         text = "Component Kit",
                         style = MaterialTheme.typography.headlineMedium,
